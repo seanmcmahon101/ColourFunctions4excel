@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>10</LangVersion>
+    <AssemblyTitle>ExcelColorFunctions</AssemblyTitle>
+    <Description>Colour-based Excel UDFs</Description>
+    <Company>Internal</Company>
+    <ExcelDnaPackCompressResources>false</ExcelDnaPackCompressResources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="ExcelDna.AddIn" Version="1.*" />
+    <PackageReference Include="ExcelDna.Integration" Version="1.*" />
+    <PackageReference Include="Microsoft.Office.Interop.Excel" Version="15.*" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AddIn\ColorFunctionsAddIn.dna" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Ribbon\RibbonUI.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

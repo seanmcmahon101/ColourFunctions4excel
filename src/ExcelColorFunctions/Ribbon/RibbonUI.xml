@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab id="tabColorFunctions" label="Colour Functions">
+        <group id="grpTools" label="Tools">
+          <button id="btnRecalc"
+                  label="Recalculate Colour Functions"
+                  imageMso="Refresh"
+                  size="large"
+                  onAction="OnRecalcClick"
+                  screentip="Force recalculate all colour functions"
+                  supertip="Click after changing cell colours to update all SUMCOLOR, AVGCOLOR and related function results." />
+          <button id="btnAbout"
+                  label="About"
+                  imageMso="Info"
+                  size="normal"
+                  onAction="OnAboutClick" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

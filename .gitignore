@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+publish/
+
+# NuGet
+*.nupkg
+packages/
+
+# IDE / Editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+
+# Rider
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ExcelDna build artifacts
+*.xll
+*.xll.config
+*.dna.bak
+
+# Installer output
+installer/output/
+installer/*.xll
+
+# Claude / AI
+.claude/
+CLAUDE.md
+.claude*
