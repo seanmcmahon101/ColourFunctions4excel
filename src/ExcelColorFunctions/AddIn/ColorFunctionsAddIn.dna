@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<DnaLibrary Name="Color Functions" RuntimeVersion="v4.0" Language="CS">
-  <ExternalLibrary Path="..\ExcelColorFunctions.dll" ExplicitExports="false" ExplicitRegistration="false" ComServer="true" />
-</DnaLibrary>

@@ -16,7 +16,7 @@
     <PackageReference Include="Microsoft.Office.Interop.Excel" Version="15.*" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="AddIn\ColorFunctionsAddIn.dna" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="ColorFunctionsAddIn.dna" CopyToOutputDirectory="PreserveNewest" />
     <None Include="Ribbon\RibbonUI.xml">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
